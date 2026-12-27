@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Superficie directa para pantalla completa: el decodificador escribe en la
+  SurfaceView sin que la GPU de la interfaz tenga que componer cada frame
+  (es lo que hace VLC). La versión TextureView se conserva para la miniatura,
+  la vista previa y el filtro de imagen.
+-->
+<androidx.media3.ui.PlayerView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:surface_type="surface_view"
+    app:use_controller="false"
+    app:show_buffering="never" />

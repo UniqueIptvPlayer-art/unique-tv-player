@@ -1,0 +1,16 @@
+# Build / tooling artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Generated packages / binaries
+*.apk
+*.zip
+*.keystore
+*.jks

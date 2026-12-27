@@ -1,0 +1,61 @@
+name: Compilar APK y ZIP
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Dar permisos al wrapper
+        run: chmod +x ./gradlew
+
+      - name: Compilar APK de Release
+        run: ./gradlew assembleRelease --no-daemon
+
+      - name: Preparar NebulaTV.apk y NebulaTV.zip
+        run: |
+          set -euo pipefail
+          APK="$(find app/build/outputs/apk/release -name '*.apk' | head -n 1)"
+          test -n "$APK"
+          cp "$APK" NebulaTV.apk
+          rm -f NebulaTV.zip
+          zip -r NebulaTV.zip . \
+            -x '.git/*' '.gradle/*' '.kotlin/*' 'build/*' 'app/build/*' \
+               'local.properties' 'NebulaTV.apk' 'NebulaTV.zip'
+
+      - name: Subir artefactos
+        uses: actions/upload-artifact@v4
+        with:
+          name: NebulaTV-entrega
+          path: |
+            NebulaTV.apk
+            NebulaTV.zip
+
+      - name: Publicar Release con APK y ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="v${GITHUB_RUN_NUMBER}-$(date +%Y%m%d%H%M)"
+          gh release create "$TAG" NebulaTV.apk NebulaTV.zip \
+            --title "NEBULA TV $TAG" \
+            --notes "APK instalable y ZIP con todo el código fuente. Descarga directa: https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/NebulaTV.apk y https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/NebulaTV.zip" \
+            --latest
