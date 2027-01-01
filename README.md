@@ -8,20 +8,20 @@
 
 <p align="center">
   <a href="https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk">
-    <strong>⬇️ Download the APK</strong>
+    <strong>⬇️ Download Unique TV Player 1.12.8 on GitHub (Uptodown update in review)</strong>
   </a>
 </p>
 
 Fast, clean and remote-friendly player for **Android TV, TV boxes and Fire TV**.
-Bring the lists you already have and enjoy them with a modern interface: program guide,
-favorites, profiles, parental controls and more.
+Bring the lists you already have and enjoy them with a modern interface: multiview, scheduled recordings, a 24-hour guide, actor faces, language improvements, external player at the same minute, improved left sidebar order,
+favorites, profiles and parental controls. Empty player: bring your own Xtream Codes, M3U or MAG portal.
 
 - 📺 Made for the big screen (works with the TV remote)
 - ⚡ Fast and lightweight
 - 🎨 Clean, modern design
 - 🔒 Your data stays on your device
 
-**7-day free trial.** Then Pro once: **€19.99, forever.** No subscriptions.
+**7-day free trial.** Then Pro once: **€19.99 once for 2 devices, forever.** No subscriptions.
 
 [Website](https://uniqueiptvplayer-art.github.io/unique-tv-player/) ·
 [Download APK](https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk) ·
