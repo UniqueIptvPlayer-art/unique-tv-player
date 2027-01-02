@@ -7,9 +7,11 @@
 <p align="center"><strong>Your TV. Your lists. One beautiful app.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk">
-    <strong>⬇️ Download Unique TV Player 1.12.12 on GitHub (Uptodown update in review)</strong>
+  <a href="https://unique-tv-player.en.uptodown.com/android">
+    <strong>⬇️ Download Unique TV Player 1.12.12 on Uptodown (recommended)</strong>
   </a>
+  <br>
+  <a href="https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk">Download on GitHub</a>
 </p>
 
 Fast, clean and remote-friendly player for **Android TV, TV boxes and Fire TV**.
@@ -24,7 +26,8 @@ favorites, profiles and parental controls. Empty player: bring your own Xtream C
 **7-day free trial.** Then Pro once: **€19.99 once for 2 devices, forever.** No subscriptions.
 
 [Website](https://uniqueiptvplayer-art.github.io/unique-tv-player/) ·
-[Download APK](https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk) ·
+[Download on Uptodown](https://unique-tv-player.en.uptodown.com/android) ·
+[Download APK on GitHub](https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk) ·
 [Support](https://uniqueiptvplayer-art.github.io/unique-tv-player/support.html)
 
 > Unique TV Player is a media player. It does not provide, host or sell any content.
